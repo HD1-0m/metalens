@@ -1,0 +1,6 @@
+{
+  "name": "MetaLens",
+  "description": "A precision image metadata extractor that visualizes EXIF data with technical clarity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
